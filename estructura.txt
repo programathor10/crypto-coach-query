@@ -1,0 +1,25 @@
+crypto-coach-query/
+├─ app/
+│  ├─ main.py
+│  ├─ config.py
+│  ├─ schemas/
+│  │  ├─ query.py        # modelos Pydantic de entrada
+│  │  └─ response.py     # modelos de salida (respuesta estructurada)
+│  ├─ services/
+│  │  ├─ nlp_intent.py   # lógica de intención + extracción de entidades
+│  │  ├─ coingecko.py    # cliente para datos de mercado
+│  │  └─ lemon_yields.py # lectura de rendimientos de Lemon (desde JSON)
+│  ├─ data/
+│  │  └─ lemon_yields.json
+│  └─ api/
+│     └─ v1/
+│        └─ query_routes.py  # router con /query, /health, etc.
+│
+├─ frontend/
+│  ├─ index.html
+│  ├─ app.js           # fetch al backend
+│  └─ styles.css
+│
+├─ .env.example        # ejemplo de variables (API keys, etc.)
+├─ requirements.txt
+└─ README.md
